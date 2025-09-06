@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Crestwood Academy — Campus Companion</title>
+
+  <!-- Fonts + Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css"/>
+  <meta name="theme-color" content="#1b0000" />
+</head>
+<body>
+
+  <!-- Cursor Fairy Dust -->
+  <canvas id="fairy-canvas" aria-hidden="true"></canvas>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#home">
+        <i class="fa-solid fa-wand-magic-sparkles brand-icon"></i>
+        <span class="brand-name">Crestwood Academy</span>
+      </a>
+      <nav>
+        <ul class="links">
+          <li><a href="#about" data-i18n="nav_about">About</a></li>
+          <li><a href="#courses" data-i18n="nav_courses">Courses</a></li>
+          <li><a href="#life" data-i18n="nav_life">Campus Life</a></li>
+          <li><a href="#assistant" data-i18n="nav_ai">AI Buddy</a></li>
+          <li><a href="#lost" data-i18n="nav_lost">Lost & Found</a></li>
+          <li><a href="#wellness" data-i18n="nav_wellness">Wellness</a></li>
+          <li><a href="#rewards" data-i18n="nav_rewards">Rewards</a></li>
+          <li><a href="#internships" data-i18n="nav_intern">Internships</a></li>
+        </ul>
+      </nav>
+      <div class="nav-cta">
+        <button id="langToggle" class="btn-ghost" title="English / हिंदी">
+          <i class="fa-solid fa-language"></i>
+        </button>
+        <button class="btn-primary" id="btnLogin">
+          <i class="fa-solid fa-user"></i> <span data-i18n="login">Login</span>
+        </button>
+        <button class="hamburger" id="ham"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero" aria-label="Hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content reveal">
+      <h1 class="title">
+        <span class="gradient-gold">Crestwood Academy</span>
+      </h1>
+      <p class="subtitle" data-i18n="hero_sub">
+        A magical hub for notices, maps, AI study help & wellness — all in one place.
+      </p>
+      <div class="cta-row">
+        <a href="#assistant" class="btn-primary glow"><i class="fa-solid fa-robot"></i> <span data-i18n="cta_try_ai">Try AI Buddy</span></a>
+        <a href="#life" class="btn-ghost"><i class="fa-solid fa-school"></i> <span data-i18n="cta_explore">Explore Campus</span></a>
+      </div>
+    </div>
+    <div class="hero-bottom-haze"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section reveal">
+    <div class="section-head">
+      <h2><i class="fa-solid fa-feather-pointed"></i> <span data-i18n="about_title">About Us</span></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-card">
+        <h3 data-i18n="about_mission">Our Mission</h3>
+        <p data-i18n="about_text">We blend tradition with technology — empowering students with a seamless digital campus that feels…well, magical.</p>
+      </div>
+      <div class="about-card">
+        <h3 data-i18n="about_stats">Fast Facts</h3>
+        <ul class="stats">
+          <li><i class="fa-solid fa-users"></i> 2,100+ Students</li>
+          <li><i class="fa-solid fa-person-chalkboard"></i> 140 Faculty</li>
+          <li><i class="fa-solid fa-trophy"></i> 25+ Clubs & Societies</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section id="courses" class="section reveal">
+    <div class="section-head">
+      <h2><i class="fa-solid fa-book"></i> <span data-i18n="courses_title">Courses</span></h2>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <i class="fa-solid fa-atom"></i>
+        <h3>Physics</h3>
+        <p>Mechanics, Optics, EM & Modern Physics.</p>
+      </article>
+      <article class="card">
+        <i class="fa-solid fa-code"></i>
+        <h3>Computer Science</h3>
+        <p>Web, DSA, AI/ML basics, security.</p>
+      </article>
+      <article class="card">
+        <i class="fa-solid fa-flask"></i>
+        <h3>Chemistry</h3>
+        <p>Organic, inorganic, analytical labs.</p>
+      </article>
+      <article class="card">
+        <i class="fa-solid fa-calculator"></i>
+        <h3>Mathematics</h3>
+        <p>Algebra, Calculus, Probability, Stats.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- CAMPUS LIFE -->
+  <section id="life" class="section reveal">
+    <div class="section-head">
+      <h2><i class="fa-solid fa-chess-rook"></i> <span data-i18n="life_title">Campus Life</span></h2>
+    </div>
+    <div class="life-row">
+      <div class="life-card">
+        <h3><i class="fa-solid fa-drum"></i> Arts & Culture</h3>
+        <p>Annual fests, theatre, music & literature circles.</p>
+      </div>
+      <div class="life-card">
+        <h3><i class="fa-solid fa-basketball"></i> Sports</h3>
+        <p>Cricket, football, basketball, track & field.</p>
+      </div>
+      <div class="life-card">
+        <h3><i class="fa-solid fa-people-group"></i> Communities</h3>
+        <p>Robotics, eco-club, finance, coding & more.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI STUDY ASSISTANT -->
+  <section id="assistant" class="section reveal">
+    <div class="section-head">
+      <h2><i class="fa-solid fa-robot"></i> <span data-i18n="ai_title">AI Study Buddy</span></h2>
+      <div class="tools">
+        <button id="voiceBtn" class="btn-ghost"><i class="fa-solid fa-microphone"></i> <span data-i18n="voice">Voice</span></button>
+      </div>
+    </div>
+    <div class="ai-wrap">
+      <textarea id="aiPrompt" rows="3" placeholder="Explain Chapter 5 Physics in simple terms…"></textarea>
+      <div class="row">
+        <button id="askAI" class="btn-primary"><i class="fa-solid fa-wand-magic-sparkles"></i> <span data-i18n="ask">Ask</span></button>
+        <small class="muted" data-i18n="ai_note">Demo mode: local smart tips (no external API).</small>
+      </div>
+      <div id="aiAnswer" class="ai-answer"></div>
+    </div>
+  </section>
+
+  <!-- LOST & FOUND -->
+  <section id="lost" class="section reveal">
+    <div class="section-head">
+      <h2><i class="fa-solid fa-magnifying-glass"></i> <span data-i18n="lost_title">Lost & Found</span></h2>
+      <button id="addLF" class="btn-ghost"><i class="fa-solid fa-plus"></i> <span data-i18n="report">Report</span></button>
+    </div>
+    <div id="lfList" class="grid"></div>
+  </section>
+
+  <!-- WELLNESS -->
+  <section id="wellness" class="section reveal">
+    <div class="section-head">
+      <h2><i class="fa-solid fa-heart-pulse"></i> <span data-i18n="well_title">Wellness Corner</span></h2>
+    </div>
+    <div class="wellness">
+      <blockquote id="quote">“One kind thought at a time.”</blockquote>
+      <div class="row">
+        <button id="breathe" class="btn-primary"><i class="fa-solid fa-wind"></i> <span data-i18n="breathe">1-Minute Breathe</span></button>
+        <button id="playChime" class="btn-ghost"><i class="fa-solid fa-bell"></i> <span data-i18n="chime">Play Chime</span></button>
+      </div>
+      <div id="breathCircle" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- REWARDS -->
+  <section id="rewards" class="section reveal">
+    <div class="section-head">
+      <h2><i class="fa-solid fa-medal"></i> <span data-i18n="rew_title">Rewards & Badges</span></h2>
+    </div>
+    <div class="rewards">
+      <div class="points">
+        <span data-i18n="points">Points</span>:
+        <strong id="points">0</strong>
+      </div>
+      <div id="badges" class="badges"></div>
+      <small class="muted" data-i18n="rew_hint">Earn points by using AI Buddy or posting in Lost & Found.</small>
+    </div>
+  </section>
+
+  <!-- INTERNSHIP FINDER -->
+  <section id="internships" class="section reveal">
+    <div class="section-head">
+      <h2><i class="fa-solid fa-briefcase"></i> <span data-i18n="intern_title">Internships & Skills</span></h2>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <i class="fa-solid fa-code"></i>
+        <h3>Frontend Intern</h3>
+        <p>React / Tailwind — 8 weeks.</p>
+        <button class="btn-ghost sm">View</button>
+      </article>
+      <article class="card">
+        <i class="fa-solid fa-database"></i>
+        <h3>Data Intern</h3>
+        <p>Python / SQL — 10 weeks.</p>
+        <button class="btn-ghost sm">View</button>
+      </article>
+      <article class="card">
+        <i class="fa-solid fa-flask"></i>
+        <h3>Research Assistant</h3>
+        <p>Lab work — 6 weeks.</p>
+        <button class="btn-ghost sm">View</button>
+      </article>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Made with <span class="heart">♥</span> at Crestwood • <button id="sos" class="btn-primary sm"><i class="fa-solid fa-triangle-exclamation"></i> Emergency</button></p>
+  </footer>
+
+  <!-- LOGIN / SIGNUP MODALS -->
+  <dialog id="authModal" class="modal">
+    <div class="modal-card">
+      <button class="modal-x" id="closeAuth">&times;</button>
+      <div class="tabs">
+        <button class="tab active" data-tab="login"><i class="fa-solid fa-right-to-bracket"></i> <span data-i18n="login">Login</span></button>
+        <button class="tab" data-tab="signup"><i class="fa-solid fa-user-plus"></i> <span data-i18n="signup">Sign Up</span></button>
+      </div>
+      <div class="tab-panels">
+        <form id="loginForm" class="panel active">
+          <label>Email<input type="email" required></label>
+          <label>Password<input type="password" required></label>
+          <button class="btn-primary" type="submit"><i class="fa-solid fa-unlock"></i> <span data-i18n="login">Login</span></button>
+        </form>
+        <form id="signupForm" class="panel">
+          <label>Name<input type="text" required></label>
+          <label>Email<input type="email" required></label>
+          <label>Password<input type="password" required minlength="6"></label>
+          <button class="btn-primary" type="submit"><i class="fa-solid fa-check"></i> <span data-i18n="signup">Sign Up</span></button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- LOST & FOUND MODAL -->
+  <dialog id="lfModal" class="modal">
+    <div class="modal-card">
+      <button class="modal-x" id="closeLF">&times;</button>
+      <h3><i class="fa-solid fa-magnifying-glass"></i> <span data-i18n="report_item">Report Item</span></h3>
+      <label><span data-i18n="lf_type">Type</span>
+        <select id="lfType">
+          <option>Lost</option>
+          <option>Found</option>
+        </select>
+      </label>
+      <label><span data-i18n="lf_item">Item</span>
+        <input id="lfItem" placeholder="ID card / Bottle / Notebook…"/>
+      </label>
+      <label><span data-i18n="lf_loc">Location</span>
+        <input id="lfLoc" placeholder="Library, Field, Auditorium…" />
+      </label>
+      <label><span data-i18n="lf_details">Details</span>
+        <textarea id="lfDetails" rows="3"></textarea>
+      </label>
+      <div class="row">
+        <button id="saveLF" class="btn-primary"><i class="fa-solid fa-paper-plane"></i> <span data-i18n="post">Post</span></button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- SOS MODAL -->
+  <dialog id="sosModal" class="modal">
+    <div class="modal-card">
+      <button class="modal-x" id="closeSos">&times;</button>
+      <h3><i class="fa-solid fa-triangle-exclamation"></i> Emergency</h3>
+      <p>Campus Security: <a href="tel:+100">100</a> • Health: <a href="tel:+102">102</a></p>
+      <p class="muted">This is a demo. Replace with real contacts.</p>
+    </div>
+  </dialog>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
